@@ -9,7 +9,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png",
 
 	// 名字
-	name: "Norman Cheng",
+	name: "GeekDad Norman",
 
 	// 个人签名
 	bio: "Get it Done, Norman.",
