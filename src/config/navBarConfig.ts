@@ -37,7 +37,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 	});
 
 	//社交及其子菜单
-	links.push({
+	/*links.push({
 		name: "社交",
 		url: "#",
 		icon: "material-symbols:group",
@@ -48,10 +48,10 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 留言
 			LinkPresets.Guestbook,
 		],
-	});
+	});*/
 
 	// 我的及其子菜单
-	links.push({
+	/*links.push({
 		name: "我的",
 		url: "#",
 		icon: "material-symbols:person",
@@ -80,9 +80,9 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// MyAnimeList
 			LinkPresets.MAL,
 		],
-	});
+	});*/
 
-	// 关于及其子菜单
+	/*// 关于及其子菜单
 	links.push({
 		name: "关于",
 		url: "#",
@@ -94,6 +94,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			// 关于页面
 			LinkPresets.About,
 		],
+	});*/
+
+	links.push({
+  		name: "關於",
+  		url: "/about/",
+  		icon: "material-symbols:info",
 	});
 
 	// 自定义导航栏链接
